@@ -1,0 +1,130 @@
+@import "tailwindcss" source("../");
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --cream: #f5f0e8;
+  --ink: #1c1c1c;
+  --orange: #ff4b1f;
+  --yellow: #ffe135;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: 'Instrument Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Bebas Neue', Impact, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.tee-card {
+  position: relative;
+  border: 2.5px solid var(--ink);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tee-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0px var(--ink);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  padding: 12px 28px;
+  border: 2.5px solid var(--ink);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+  text-decoration: none;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--orange);
+  border-color: var(--orange);
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  color: var(--ink);
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  padding: 10px 22px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  text-decoration: none;
+}
+
+.btn-outline:hover {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.filter-pill {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  padding: 6px 18px;
+  border: 2px solid var(--ink);
+  border-radius: 100px;
+  cursor: pointer;
+  background: transparent;
+  color: var(--ink);
+  transition: all 0.15s;
+}
+
+.filter-pill:hover {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.filter-pill.pill-active {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.filter-pill.pill-funny.pill-active {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: white;
+}
+
+.filter-pill.pill-motivational.pill-active {
+  background: var(--ink);
+  color: var(--yellow);
+}
+
+.filter-pill.pill-relatable.pill-active {
+  background: var(--ink);
+  color: #C8B8FF;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
